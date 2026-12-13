@@ -7,7 +7,6 @@ import { tap } from 'rxjs/operators';
 import { IAgnibhaProfile } from '../interface/IAgnibhaProfile.interface';
 import { AgnibhaDataService } from '../../core/services/agnibhaData/agnibha-data.service';
 
-
 export const userResolver: ResolveFn<IAgnibhaProfile> = () => {
   const http = inject(HttpClient);
   const userService = inject(AgnibhaDataService);
@@ -17,9 +16,9 @@ export const userResolver: ResolveFn<IAgnibhaProfile> = () => {
     return Promise.resolve(cachedData); // no need to hit API
   }
 
-  return http.get<IAgnibhaProfile>('http://localhost:4000/agnibha/getProfile', {
-    withCredentials: true
-  }).pipe(
-    tap((data) => userService.setUserData(data))
-  );
+  return http
+    .get<IAgnibhaProfile>('/agnibha/getProfile', {
+      withCredentials: true,
+    })
+    .pipe(tap((data) => userService.setUserData(data)));
 };

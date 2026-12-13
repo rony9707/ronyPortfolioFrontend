@@ -43,13 +43,7 @@
       'xl:translate-x-0': true,
     }"
   >
-    <app-sidebar
-      [activeSection]="activeSection()"
-      [socialLinks]="agnibhaData()!.socialLinks"
-      [pfp]="agnibhaData()!.info[9].value"
-      (closeSidebarEvent)="closeSidebar($event)"
-    >
-    </app-sidebar>
+    <app-sidebar (closeSidebarEvent)="closeSidebar($event)"> </app-sidebar>
   </section>
 
   <!-- Scrollable Container -->
@@ -63,55 +57,48 @@
     }
     <!-- Home Section -->
     <header #indexSection class="even" id="indexSection">
-      <app-index [videoBg]="agnibhaData()!.info[12]!.value"></app-index>
+      <app-index></app-index>
     </header>
 
     @defer {
       <!-- About Me Section -->
       <article #aboutSection class="pt-10 pb-10 odd" id="aboutSection">
-        <app-about [agnibhaData]="agnibhaData()"></app-about>
+        <app-about></app-about>
       </article>
     }
 
     @defer {
       <!-- Interests Section -->
       <article #interestsSection class="pt-10 pb-10 even" id="interestsSection">
-        <app-interests
-          [songList]="agnibhaData()!.songs"
-          (music_play_status)="music_play_status($event)"
-        ></app-interests>
+        <app-interests></app-interests>
       </article>
     }
 
     @defer {
       <!-- Skills Section -->
       <article class="pt-10 pb-10 odd">
-        <app-skills [skills]="agnibhaData()!.skills"></app-skills>
+        <app-skills></app-skills>
       </article>
     }
 
     @defer {
       <!-- Resume Section -->
       <article #resumeSection class="pt-10 pb-10 even" id="resumeSection">
-        <app-resume
-          [experience]="agnibhaData()!.experiences"
-          [agnibhaData]="agnibhaData()"
-          [resumeDownloadLink]="agnibhaData()!.info[11]!.value"
-        ></app-resume>
+        <app-resume></app-resume>
       </article>
     }
 
     @defer {
       <!-- Portfolio Section -->
       <article #portfolioSection class="pt-10 pb-10 odd" id="portfolioSection">
-        <app-portfolio [portfolios]="agnibhaData()!.portfolios"></app-portfolio>
+        <app-portfolio></app-portfolio>
       </article>
     }
 
     @defer {
       <!-- Contact Me Section -->
       <article #contactSection class="pt-10 pb-10 even" id="contactSection">
-        <app-contactme [agnibhaData]="agnibhaData()"></app-contactme>
+        <app-contactme></app-contactme>
       </article>
     }
     <!-- Footer Section -->

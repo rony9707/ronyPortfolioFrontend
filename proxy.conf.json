@@ -1,0 +1,7 @@
+{
+  "/agnibha": {
+    "target": "https://agnibha-portfolio-backend.vercel.app",
+    "secure": true,
+    "changeOrigin": true
+  }
+}

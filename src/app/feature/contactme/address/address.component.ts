@@ -1,8 +1,8 @@
-import { Component, inject, input } from '@angular/core';
-import { IAgnibhaProfile } from '../../../shared/interface/IAgnibhaProfile.interface';
+import { Component, inject } from '@angular/core';
 import { IntersectionObserverDirective } from '../../../shared/directive/intersection-observer.directive';
 import { CommonService } from '../../../shared/services/common/common.service';
 import { DomSanitizer, SafeResourceUrl } from '@angular/platform-browser';
+import { AgnibhaDataService } from '../../../core/services/agnibhaData/agnibha-data.service';
 
 @Component({
   selector: 'app-address',
@@ -13,16 +13,11 @@ import { DomSanitizer, SafeResourceUrl } from '@angular/platform-browser';
 })
 export class AddressComponent {
   //Decleare Properties here
-  agnibhaData = input<IAgnibhaProfile | null>(null);
-
+  readonly agnibhaData = inject(AgnibhaDataService).profile;
   private sanitizer = inject(DomSanitizer);
-
-  mapUrl: SafeResourceUrl;
-
-  constructor() {
-    this.mapUrl = this.sanitizer.bypassSecurityTrustResourceUrl(
-      'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5207.763595006617!2d88.40834558149784!3d22.637181741311156!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39f89e6d45b4617d%3A0xeaaa11462b70357b!2sDum%20Dum%20Cantonment!5e0!3m2!1sen!2sin!4v1748711985791!5m2!1sen!2sin&z=25',
-    );
-  }
   public commonService = inject(CommonService);
+
+  mapUrl: SafeResourceUrl = this.sanitizer.bypassSecurityTrustResourceUrl(
+    'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5207.763595006617!2d88.40834558149784!3d22.637181741311156!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39f89e6d45b4617d%3A0xeaaa11462b70357b!2sDum%20Dum%20Cantonment!5e0!3m2!1sen!2sin!4v1748711985791!5m2!1sen!2sin&z=25',
+  );
 }

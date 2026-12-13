@@ -4,7 +4,6 @@ import {
   ElementRef,
   inject,
   OnDestroy,
-  OnInit,
   signal,
   ViewChild,
 } from '@angular/core';
@@ -16,14 +15,13 @@ import { ContactmeComponent } from '../../feature/contactme/contactme.component'
 import { SidebarComponent } from '../../feature/sidebar/sidebar.component';
 import { SectionScrollService } from '../services/sectionScroll/section-scroll.service';
 import { Subscription } from 'rxjs';
-import { ActivatedRoute } from '@angular/router';
-import { IAgnibhaProfile } from '../../shared/interface/IAgnibhaProfile.interface';
 import { SkillsComponent } from '../../feature/skills/skills.component';
 import { InterestsComponent } from '../../feature/interests/interests.component';
 import { SongService } from '../../shared/services/song/song.service';
 import { CloseComponent } from '../../shared/components/close/close.component';
 import { FooterComponent } from '../../feature/footer/footer.component';
 import { AsyncPipe, NgClass } from '@angular/common';
+import { AgnibhaDataService } from '../services/agnibhaData/agnibha-data.service';
 
 @Component({
   selector: 'app-home',
@@ -45,13 +43,7 @@ import { AsyncPipe, NgClass } from '@angular/common';
   templateUrl: './home.component.html',
   styleUrl: './home.component.css',
 })
-export class HomeComponent implements OnInit, AfterViewInit, OnDestroy {
-  //FUNCTIONALITY of this component
-  //   1. Which section to navigate coming from "Navigation Button Component"
-  //   2. Highlight the button of the sction section
-  //
-
-  // Declare properties here
+export class HomeComponent implements AfterViewInit, OnDestroy {
   activeSection = signal<string>('indexSection');
   sidebarOpen = signal(false);
   @ViewChild('scrollContainer') scrollContainer!: ElementRef<HTMLDivElement>;
@@ -61,7 +53,6 @@ export class HomeComponent implements OnInit, AfterViewInit, OnDestroy {
   @ViewChild('portfolioSection') portfolioSection!: ElementRef;
   @ViewChild('interestsSection') interestsSection!: ElementRef;
   @ViewChild('contactSection') contactSection!: ElementRef;
-  agnibhaData = signal<IAgnibhaProfile | null>(null);
   @ViewChild('canvas', { static: false })
   canvas!: ElementRef<HTMLCanvasElement>;
 
@@ -73,13 +64,9 @@ export class HomeComponent implements OnInit, AfterViewInit, OnDestroy {
 
   // Inject services here
   public scrollService = inject(SectionScrollService);
-  private route = inject(ActivatedRoute);
   public songService = inject(SongService);
-
-  ngOnInit(): void {
-    const user: IAgnibhaProfile = this.route.snapshot.data['user'];
-    this.agnibhaData.set(user);
-  }
+  private agnibhaDataService = inject(AgnibhaDataService);
+  readonly agnibhaData = this.agnibhaDataService.profile;
 
   ngAfterViewInit(): void {
     this.$scrollSub = this.scrollService.section$.subscribe((sectionName) => {
