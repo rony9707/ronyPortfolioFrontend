@@ -1,6 +1,6 @@
 import { Injectable, computed, signal } from '@angular/core';
-import { BehaviorSubject } from 'rxjs';
 import { IAgnibhaProfile } from '../../../shared/interface/IAgnibhaProfile.interface';
+import agnibhaConfig from './agnibha.config.json';
 
 @Injectable({
   providedIn: 'root',
@@ -18,15 +18,21 @@ export class AgnibhaDataService {
   readonly certificates = computed(() => this.profile()?.certificates ?? []);
   readonly meterics = computed(() => this.profile()?.meterics ?? []);
 
-  private userDataSubject = new BehaviorSubject<IAgnibhaProfile | null>(null);
-  readonly userData$ = this.userDataSubject.asObservable();
+  constructor() {
+    this.loadProfileFromConfig();
+  }
 
-  setUserData(data: IAgnibhaProfile) {
+  setUserData(data: IAgnibhaProfile): void {
     this.profileSignal.set(data);
-    this.userDataSubject.next(data);
   }
 
   getUserData(): IAgnibhaProfile | null {
     return this.profileSignal();
+  }
+
+  loadProfileFromConfig(): IAgnibhaProfile {
+    const profile = agnibhaConfig as unknown as IAgnibhaProfile;
+    this.setUserData(profile);
+    return profile;
   }
 }

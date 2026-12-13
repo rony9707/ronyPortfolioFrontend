@@ -2,13 +2,10 @@
 import { inject } from '@angular/core';
 import { ResolveFn } from '@angular/router';
 
-import { HttpClient } from '@angular/common/http';
-import { tap } from 'rxjs/operators';
 import { IAgnibhaProfile } from '../interface/IAgnibhaProfile.interface';
 import { AgnibhaDataService } from '../../core/services/agnibhaData/agnibha-data.service';
 
 export const userResolver: ResolveFn<IAgnibhaProfile> = () => {
-  const http = inject(HttpClient);
   const userService = inject(AgnibhaDataService);
 
   const cachedData = userService.getUserData();
@@ -16,9 +13,5 @@ export const userResolver: ResolveFn<IAgnibhaProfile> = () => {
     return Promise.resolve(cachedData); // no need to hit API
   }
 
-  return http
-    .get<IAgnibhaProfile>('/agnibha/getProfile', {
-      withCredentials: true,
-    })
-    .pipe(tap((data) => userService.setUserData(data)));
+  return Promise.resolve(userService.loadProfileFromConfig());
 };

@@ -1,5 +1,6 @@
 import {
   AfterViewInit,
+  ChangeDetectionStrategy,
   Component,
   ElementRef,
   inject,
@@ -21,7 +22,6 @@ import { SongService } from '../../shared/services/song/song.service';
 import { CloseComponent } from '../../shared/components/close/close.component';
 import { FooterComponent } from '../../feature/footer/footer.component';
 import { AsyncPipe, NgClass } from '@angular/common';
-import { AgnibhaDataService } from '../services/agnibhaData/agnibha-data.service';
 
 @Component({
   selector: 'app-home',
@@ -42,6 +42,7 @@ import { AgnibhaDataService } from '../services/agnibhaData/agnibha-data.service
   ],
   templateUrl: './home.component.html',
   styleUrl: './home.component.css',
+  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class HomeComponent implements AfterViewInit, OnDestroy {
   activeSection = signal<string>('indexSection');
@@ -65,8 +66,6 @@ export class HomeComponent implements AfterViewInit, OnDestroy {
   // Inject services here
   public scrollService = inject(SectionScrollService);
   public songService = inject(SongService);
-  private agnibhaDataService = inject(AgnibhaDataService);
-  readonly agnibhaData = this.agnibhaDataService.profile;
 
   ngAfterViewInit(): void {
     this.$scrollSub = this.scrollService.section$.subscribe((sectionName) => {

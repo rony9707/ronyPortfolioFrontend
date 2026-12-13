@@ -1,0 +1,216 @@
+{
+  "info": [
+    {
+      "key": "aboutMe",
+      "value": "This is Agnibha, a Fullstack Web Developer from Kolkata. Currently, I'm working with Capgemini in Mumbai. I'm passionate about creating efficient and innovative software solutions and front end design."
+    },
+    { "key": "birthday", "value": "02-07-1997" },
+    { "key": "phoneNumber", "value": "+91 7003652082" },
+    { "key": "degree", "value": "B.Tech in C.S.E" },
+    { "key": "languagesKnown", "value": "Bengali, English & Hindi" },
+    { "key": "email", "value": "chowdhury.agnibha.98@gmail.com" },
+    {
+      "key": "description",
+      "value": "Respectful self-motivator gifted at finding reliable solutions for software issues. Fluent in English, Hindi and Bengali and accustomed to working with cross-cultural, global teams, Excellent team player with a positive attitude."
+    },
+    { "key": "location", "value": "Kolkata, India" },
+    { "key": "address", "value": "Dumdum, N.24 Parganas, West Bengal, India" },
+    {
+      "key": "pfp",
+      "value": "https://ik.imagekit.io/4vbl4lvfh/portfolio/Images/pfp.jpg?updatedAt=1755503204075"
+    },
+    {
+      "key": "pfp",
+      "value": "https://ik.imagekit.io/4vbl4lvfh/portfolio/Images/pfp_2.webp?updatedAt=1755503263376"
+    },
+    {
+      "key": "downloadResume",
+      "value": "https://imagekit.io/api/v2/files/68a2dae45c7cd75eb89768d7/download?fileName=Agnibha_Chowdhury_Resume_V1.0-1-1(2).7z"
+    },
+    {
+      "key": "videoBG",
+      "value": "https://imagekit.io/player/embed/4vbl4lvfh/portfolio/cart1.mp4?updatedAt=1755494226930&thumbnail=https%3A%2F%2Fik.imagekit.io%2F4vbl4lvfh%2Fportfolio%2Fcart1.mp4%2Fik-thumbnail.jpg%3FupdatedAt%3D1755494226930&updatedAt=1755494226930"
+    }
+  ],
+  "meterics": [
+    {
+      "type": "itExperience",
+      "count": 0,
+      "description": "Year's of IT Experience",
+      "svgImage": "assets/SVG/it.svg"
+    },
+    {
+      "type": "hoursOfSupport",
+      "count": 0,
+      "description": "Hours of Support",
+      "svgImage": "assets/SVG/time.svg"
+    },
+    {
+      "type": "numberOfTechUsed",
+      "count": 8,
+      "description": "Number of Technologies Used",
+      "svgImage": "assets/SVG/technology.svg"
+    },
+    {
+      "type": "certificatesEarned",
+      "count": 5,
+      "description": "Certificates Earned",
+      "svgImage": "assets/SVG/certificate.svg"
+    }
+  ],
+  "certificates": [
+    "https://certificates.dev/.netlify/images?url=https:%2F%2Fapi.certificates.dev%2Fcertificates%2Fthumbnail%2Fa03a1468-3277-4123-a7ff-39968cdcc3ee.jpg",
+    "https://certificates.dev/.netlify/images?url=https:%2F%2Fapi.certificates.dev%2Fcertificates%2Fthumbnail%2Fa03a1468-3277-4123-a7ff-39968cdcc3ee.jpg"
+  ],
+  "skills": [
+    { "type": "html", "description": "HTML", "percentage": 85 },
+    { "type": "css", "description": "CSS", "percentage": 80 },
+    { "type": "angular", "description": "Angular", "percentage": 80 },
+    { "type": "typescript", "description": "Typescript", "percentage": 70 },
+    { "type": "mssql", "description": "MS SQL", "percentage": 80 },
+    { "type": "restapi", "description": "RestAPI", "percentage": 80 },
+    { "type": "azure", "description": "Azure", "percentage": 70 },
+    { "type": "node", "description": "Node Js", "percentage": 60 }
+  ],
+  "portfolios": [
+    {
+      "type": "Project",
+      "projectName": "Login, Registration, Shooting Game and Paint",
+      "imageLink": "https://ik.imagekit.io/4vbl4lvfh/portfolio/Images/projects/LoginRegistration.JPG?updatedAt=1755505068442",
+      "progress": "Completed",
+      "githubLink": "https://github.com/rony9707/myMyself_F",
+      "projectURL": "https://bymyself01-b55df.web.app",
+      "description": "This project is a login registration website which also has a paint tool and also a shooting game with a scoreboard.",
+      "technologiesUsed": "Angular, HTML, CSS, TS, Node js, Express js, Mongo DB",
+      "projectDate": "2023-12-05"
+    },
+    {
+      "type": "Project",
+      "projectName": "My Portfolio",
+      "imageLink": "https://ik.imagekit.io/4vbl4lvfh/portfolio/Images/projects/MyResume.JPG?updatedAt=1755505068610",
+      "progress": "Completed",
+      "githubLink": "https://github.com/rony9707/MyPortfolioFrontend",
+      "projectURL": "https://my-portfolio-1b0d8.web.app",
+      "description": "This project is my portfolio website which has all my skills and my basic about me and has the ways to contact me.",
+      "technologiesUsed": "Angular, HTML, CSS, TS, Node js, Express js, Mongo DB",
+      "projectDate": "2024-06-08"
+    },
+    {
+      "type": "Project",
+      "projectName": "My Project Navigator",
+      "imageLink": "https://ik.imagekit.io/4vbl4lvfh/portfolio/Images/projects/MyProjectNavigator.JPG?updatedAt=1755505068589",
+      "progress": "Completed",
+      "githubLink": "https://github.com/rony9707/STARTUP-PAGE",
+      "projectURL": "Not Hosted",
+      "description": "This project is made to make my life easier in XTEL project in Capgemini. All the important links and tools are made to make my navigation easier.",
+      "technologiesUsed": "HTML, CSS, JS",
+      "projectDate": "2023-04-05"
+    },
+    {
+      "type": "Project",
+      "projectName": "Bits Of Me",
+      "imageLink": "https://ik.imagekit.io/4vbl4lvfh/portfolio/Images/projects/Bitsofm3.JPG?updatedAt=1755505068737",
+      "progress": "Completed",
+      "githubLink": "https://github.com/rony9707/BitsOfMe",
+      "projectURL": "https://bitsofm3.web.app",
+      "description": "A app to upload pics and text which will stay there for end of time.",
+      "technologiesUsed": "Angular, HTML, CSS, TS, Node js, Express js, Mongo DB",
+      "projectDate": "2025-03-01"
+    },
+    {
+      "type": "Project",
+      "projectName": "Electric Bill Payment System",
+      "imageLink": "https://ik.imagekit.io/4vbl4lvfh/portfolio/Images/projects/ElectricBillPaymentSystem.jpg?updatedAt=1755505069562",
+      "progress": "Completed",
+      "githubLink": "https://github.com/rony9707/ElectricBillPaymentSystem",
+      "projectURL": "Not Hosted",
+      "description": "My Final Year Project in college. Its not that good but it is added in this resume to show how much I have improved",
+      "technologiesUsed": "HTML, CSS, JS, PHP, MySQL",
+      "projectDate": "2019-06-01"
+    },
+    {
+      "type": "Project",
+      "projectName": "My Customizable Project Navigator V2.0",
+      "imageLink": "https://ik.imagekit.io/4vbl4lvfh/portfolio/Images/projects/MyProjectNavigatorV2.JPG?updatedAt=1755505068605",
+      "progress": "Completed",
+      "githubLink": "https://github.com/rony9707/projectNavigator",
+      "projectURL": "https://myprojectnavigator.web.app",
+      "description": "This project builds upon the foundation of Version 1, offering significant improvements for enhanced customization and ease of use. It is designed to be more accessible, allowing anyone to tailor it to their specific needs effortlessly.",
+      "technologiesUsed": "HTML, CSS, TS, AngularI",
+      "projectDate": "2024-07-14"
+    },
+    {
+      "type": "NPM Package",
+      "projectName": "Angular Grid Library",
+      "imageLink": "https://ik.imagekit.io/4vbl4lvfh/portfolio/Images/projects/Bitsofm3.JPG?updatedAt=1755505068737",
+      "progress": "Completed",
+      "npmLink": "https://www.npmjs.com/package/ag-grid-c?activeTab=readme",
+      "npmInstallCMD": "npm i ag-grid-c",
+      "description": "A table grid for angular projects to use with sorting, finterting and exporting features.",
+      "technologiesUsed": "HTML, CSS, TS, Angular, Material UI",
+      "projectDate": "2024-07-14"
+    },
+    {
+      "type": "NPM Package",
+      "projectName": "Angular Gallery Library",
+      "imageLink": "https://ik.imagekit.io/4vbl4lvfh/portfolio/Images/projects/Bitsofm3.JPG?updatedAt=1755505068737",
+      "progress": "Completed",
+      "npmLink": "https://www.npmjs.com/package/gallery-ang",
+      "npmInstallCMD": "npm i gallery-ang",
+      "description": "A simple gallery to slide your pics",
+      "technologiesUsed": "HTML, CSS, TS, Angular",
+      "projectDate": "2025-01-14"
+    }
+  ],
+  "socialLinks": [
+    {
+      "platform": "Facebook",
+      "url": "https://www.facebook.com/agnibha.chowdhury.56/",
+      "iconClass": "fa fa-facebook"
+    },
+    {
+      "platform": "Instagram",
+      "url": "https://www.instagram.com/ronynatsu/",
+      "iconClass": "fa fa-instagram"
+    },
+    {
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/channel/UCEqOhC1R_Ba68tvQrNJba2A",
+      "iconClass": "fa fa-youtube"
+    },
+    {
+      "platform": "Github",
+      "url": "https://github.com/rony9707",
+      "iconClass": "fa fa-github"
+    }
+  ],
+  "experiences": [
+    {
+      "company": "Capgemini",
+      "location": "Navi Mumbai, India",
+      "duration": "2020 June - 2025 August",
+      "responsibilities": [
+        "Contributed to business growth by generating revenue of <b>€53K</b> through solution implementation and delivery excellence.",
+        "Developed <i>business-focused</i> solutions that enhanced operational efficiency and improved turnaround time.",
+        "Diagnosed and resolved <u>complex issues</u> promptly, ensuring uninterrupted operations.",
+        "Led client engagements from requirement gathering to delivery <br><small>(effort estimation, SOW, execution)</small>.",
+        "Designed and implemented scalable programs to simplify complex tasks and streamline workflows."
+      ]
+    },
+    {
+      "company": "TCS",
+      "location": "Kolkata, India",
+      "duration": "2025 August - Present",
+      "responsibilities": [
+        " I am certified in \n  <u><b><a \n    href=\"https://certificates.dev/angular/certificates/a03a1468-3277-4123-a7ff-39968cdcc3ee\" \n    target=\"_blank\" \n    rel=\"noopener noreferrer\"\n  >\n    Mid-Level Angular Developer\n  </a></u></b> from <u><b><a href=\"https://certificates.dev\" target=\"_blank\" rel=\"noopener noreferrer\">\n  certificates.dev\n</a></u></b>"
+      ]
+    }
+  ],
+  "songs": [
+    "https://ik.imagekit.io/4vbl4lvfh/portfolio/Music/Preet.mp3?updatedAt=1755497792974",
+    "https://ik.imagekit.io/4vbl4lvfh/portfolio/Music/Spider%20Man%20Into%20the%20Spider%20Verse.mp3?updatedAt=1755497792683",
+    "https://ik.imagekit.io/4vbl4lvfh/portfolio/Music/A%20plague%20tale.mp3?updatedAt=1755502886891",
+    "https://ik.imagekit.io/4vbl4lvfh/portfolio/Music/Ezio%20s%20Family.mp3?updatedAt=1755502886837",
+    "https://ik.imagekit.io/4vbl4lvfh/portfolio/Music/paradox-128-ytshorts.savetube.me.mp3?updatedAt=1755502886746"
+  ]
+}
