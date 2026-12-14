@@ -1,37 +1,69 @@
 export const lyrics = `
-[00:04.55]Ayy, ayy, ayy, ayy (Ooh)
-[00:09.94]Ooh, ooh, ooh, ooh (Ooh)
-[00:16.45]Ayy, ayy
-[00:20.59]Ooh, ooh, ooh, ooh
-[00:27.48]Needless to say, I keep her in check
-[00:29.98]She was all bad-bad, nevertheless (Yeah)
-[00:32.98]Callin' it quits now, baby, I'm a wreck (Wreck)
-[00:35.47]Crash at my place, baby, you're a wreck (Wreck)
-[00:38.23]Needless to say, I'm keeping her in check
-[00:40.63]She was all bad-bad, nevertheless
-[00:43.38]Callin' it quits now, baby, I'm a wreck
-[00:46.38]Crash at my place, baby, you're a wreck
-[00:48.87]Thinkin' in a bad way, losin' your grip
-[00:51.63]Screamin' at my face, baby, don't trip
-[00:54.12]Someone took a big L, don't know how that felt
-[00:56.87]Lookin' at you sideways, party on tilt
-[00:59.52]Ooh-ooh, some things you just can't refuse
-[01:04.63]She wanna ride me like a cruise and I'm not tryna lose
-[01:11.43]Then you're left in the dust unless I stuck by ya
-[01:16.95]You're a sunflower, I think your love would be too much
-[01:21.58]Or you'll be left in the dust, unless I stuck by ya
-[01:27.34]You're the sunflower, you're the sunflower
-[01:31.74]Every time I'm leavin' on ya (Ooh), you don't make it easy, no (No, no)
-[01:37.39]Wish I could be there for ya (Ooh), give me a reason to go (To)
-[01:43.15]Every time I'm walkin' out (Oh), I can hear you tellin' me to turn around (Oh, oh)
-[01:47.80]Fightin' for my trust and you won't back down (No)
-[01:50.72]Even if we gotta risk it all right now, oh (Now)
-[01:53.45]I know you're scared of the unknown (-Known)
-[01:56.00]You don't wanna be alone (Alone)
-[01:58.61]I know I always come and go (And go)
-[02:01.60]But it's out of my control
-[02:04.64]And you'll be left in the dust, unless I stuck by ya
-[02:09.53]You're the sunflower, I think your love would be too much
-[02:15.03]Or you'll be left in the dust, unless I stuck by ya
-[02:20.28]You're the sunflower, you're the sunflower, yeah
+[00:23.13]Jo mai jaanti ke preet kare dukh hoy
+[00:28.64]To nagar dhindora peetati kehti
+[00:31.66]Preet na kariyo koyi
+[00:33.78]
+[00:45.96]Jo mai jaanti ke preet kare dukh hoy
+[00:51.19]To nagar dhindora peetati kehti
+[00:54.52]Preet na kariyo koyi
+[00:56.65]
+[00:57.51]Jo mai jaanti ki mann khud bairi hoy
+[01:02.78]Har nagar dindhora peetati kehti
+[01:05.97]Preet na kariyo koyi
+[01:08.18]
+[01:10.90](Kaahe bole aise bol)
+[01:13.92](Kaahe bole aise bol)
+[01:17.12]To nagar dhindora peetati kehti
+[01:20.22]Preet na kariyo koyi
+[01:22.39]
+[01:22.56](Arey dhime dhime bol)
+[01:25.37](Dhime dhime dhime bol)
+[01:28.73]Har dagar dhindora peetati kehti
+[01:31.72]Preet na kariyo koyi
+[01:33.73]
+[02:14.50]Kaash ke yun ho jaave
+[02:17.33]Neend meri khul jaave
+[02:20.25]Aur koyi kehde humse
+[02:23.70]Ye sapna tha
+[02:25.21]
+[02:26.08]Kaash ke yun ho jaave
+[02:28.82]Neend meri khul jaave
+[02:31.74]Aur koyi kehde humse
+[02:34.92]Ki sapna tha
+[02:37.91]Ki sapna tha
+[02:39.63]
+[02:40.27]Par ye sach na tha
+[02:43.17]Kya jaanu mai kaun hai sapna
+[02:45.98]Aur sach kaisa hoye
+[02:48.75]Jo mai jaanti ke preet mei paagal hoye
+[02:54.34]To dhol nagada peet ke kehti
+[02:57.42]Preet na kariyo koyi
+[02:59.61]
+[02:59.79](Kaahe bole aise bol)
+[03:02.52](Kaahe bole aise bol)
+[03:05.99]Har dagar dhindora peetati kehti
+[03:08.82]Preet na kariyo koyi
+[03:10.92]
+[04:03.20]Nain bane banjaare
+[04:06.03]Phirte maare maare
+[04:08.88]Har pal teri baat nihare
+[04:11.67]Pal pal bhar bhar aaye
+[04:13.87]
+[04:14.50]Nain bane banjaare
+[04:17.36]Phirte maare maare
+[04:20.31]Har pal teri baat nihare
+[04:23.08]Pal pal bhar bhar aaye
+[04:25.88]Pal pal bhar bhar aaye
+[04:28.27]
+[04:28.95]Mann mora murjhaaye
+[04:31.67]Kaahe tarse badra barse
+[04:34.57]Dil se nikle haaye
+[04:37.05]
+[04:42.86]Toh dhol nagada peetati kehti
+[04:45.98]Preet na kariyo koyi
+[04:48.50]Jo main jaanti ke mann khud bairi hoy
+[04:54.27]Har dagar dhindora peetati kehti
+[04:57.39]Preet na karyo koyi
+[05:00.40](Preet na karyo koyi)
+[05:02.46]
 `;

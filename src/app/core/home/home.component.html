@@ -10,19 +10,21 @@
   >
     <!-- Music Indicator -->
     @if (songService.music_status()) {
-      <img
-        class="w-8 h-8 xl:w-16 xl:h-16 cursor-pointer"
-        src="assets/images/giphy.gif"
-        width="40"
-        height="40"
-        (click)="goToMusic()"
-        alt="Loading"
-      />
-
-      <div
-        class="hidden sm:block"
-        [innerHTML]="songService.currentLyric | async"
-      ></div>
+      <div class="music-indicator flex" (click)="goToMusic()">
+        <img
+          class="music-indicator__gif"
+          src="assets/images/giphy.gif"
+          width="48"
+          height="48"
+          alt="Music playing"
+        />
+        <div
+          class="music-indicator__lyrics"
+          role="status"
+          aria-live="polite"
+          [innerHTML]="songService.currentLyric | async"
+        ></div>
+      </div>
     }
     <!-- Hamburger -->
     <div (click)="sidebarOpen.set(!sidebarOpen())" class="cursor-pointer">
