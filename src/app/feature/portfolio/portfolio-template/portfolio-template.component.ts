@@ -1,4 +1,4 @@
-import { Component, Input } from '@angular/core';
+import { Component, EventEmitter, Input, Output } from '@angular/core';
 import { Portfolio } from '../../../shared/interface/IAgnibhaProfile.interface';
 import { IntersectionObserverDirective } from '../../../shared/directive/intersection-observer.directive';
 
@@ -11,4 +11,11 @@ import { IntersectionObserverDirective } from '../../../shared/directive/interse
 })
 export class PortfolioTemplateComponent {
   @Input() MyPortfolio?: Portfolio;
+  @Output() portfolioSelected = new EventEmitter<Portfolio>();
+
+  openPortfolio(): void {
+    if (this.MyPortfolio) {
+      this.portfolioSelected.emit(this.MyPortfolio);
+    }
+  }
 }

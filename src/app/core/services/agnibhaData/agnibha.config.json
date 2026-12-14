@@ -29,7 +29,7 @@
     },
     {
       "key": "videoBG",
-      "value": "https://imagekit.io/player/embed/4vbl4lvfh/portfolio/cart1.mp4?updatedAt=1755494226930&thumbnail=https%3A%2F%2Fik.imagekit.io%2F4vbl4lvfh%2Fportfolio%2Fcart1.mp4%2Fik-thumbnail.jpg%3FupdatedAt%3D1755494226930&updatedAt=1755494226930"
+      "value": "https://ik.imagekit.io/4vbl4lvfh/portfolio/cart1.mp4?updatedAt=1755494226930"
     }
   ],
   "meterics": [
@@ -75,17 +75,6 @@
   "portfolios": [
     {
       "type": "Project",
-      "projectName": "Login, Registration, Shooting Game and Paint",
-      "imageLink": "https://ik.imagekit.io/4vbl4lvfh/portfolio/Images/projects/LoginRegistration.JPG?updatedAt=1755505068442",
-      "progress": "Completed",
-      "githubLink": "https://github.com/rony9707/myMyself_F",
-      "projectURL": "https://bymyself01-b55df.web.app",
-      "description": "This project is a login registration website which also has a paint tool and also a shooting game with a scoreboard.",
-      "technologiesUsed": "Angular, HTML, CSS, TS, Node js, Express js, Mongo DB",
-      "projectDate": "2023-12-05"
-    },
-    {
-      "type": "Project",
       "projectName": "My Portfolio",
       "imageLink": "https://ik.imagekit.io/4vbl4lvfh/portfolio/Images/projects/MyResume.JPG?updatedAt=1755505068610",
       "progress": "Completed",
@@ -97,47 +86,14 @@
     },
     {
       "type": "Project",
-      "projectName": "My Project Navigator",
+      "projectName": "AURA",
       "imageLink": "https://ik.imagekit.io/4vbl4lvfh/portfolio/Images/projects/MyProjectNavigator.JPG?updatedAt=1755505068589",
       "progress": "Completed",
-      "githubLink": "https://github.com/rony9707/STARTUP-PAGE",
-      "projectURL": "Not Hosted",
-      "description": "This project is made to make my life easier in XTEL project in Capgemini. All the important links and tools are made to make my navigation easier.",
-      "technologiesUsed": "HTML, CSS, JS",
-      "projectDate": "2023-04-05"
-    },
-    {
-      "type": "Project",
-      "projectName": "Bits Of Me",
-      "imageLink": "https://ik.imagekit.io/4vbl4lvfh/portfolio/Images/projects/Bitsofm3.JPG?updatedAt=1755505068737",
-      "progress": "Completed",
-      "githubLink": "https://github.com/rony9707/BitsOfMe",
-      "projectURL": "https://bitsofm3.web.app",
-      "description": "A app to upload pics and text which will stay there for end of time.",
-      "technologiesUsed": "Angular, HTML, CSS, TS, Node js, Express js, Mongo DB",
-      "projectDate": "2025-03-01"
-    },
-    {
-      "type": "Project",
-      "projectName": "Electric Bill Payment System",
-      "imageLink": "https://ik.imagekit.io/4vbl4lvfh/portfolio/Images/projects/ElectricBillPaymentSystem.jpg?updatedAt=1755505069562",
-      "progress": "Completed",
-      "githubLink": "https://github.com/rony9707/ElectricBillPaymentSystem",
-      "projectURL": "Not Hosted",
-      "description": "My Final Year Project in college. Its not that good but it is added in this resume to show how much I have improved",
-      "technologiesUsed": "HTML, CSS, JS, PHP, MySQL",
-      "projectDate": "2019-06-01"
-    },
-    {
-      "type": "Project",
-      "projectName": "My Customizable Project Navigator V2.0",
-      "imageLink": "https://ik.imagekit.io/4vbl4lvfh/portfolio/Images/projects/MyProjectNavigatorV2.JPG?updatedAt=1755505068605",
-      "progress": "Completed",
-      "githubLink": "https://github.com/rony9707/projectNavigator",
-      "projectURL": "https://myprojectnavigator.web.app",
-      "description": "This project builds upon the foundation of Version 1, offering significant improvements for enhanced customization and ease of use. It is designed to be more accessible, allowing anyone to tailor it to their specific needs effortlessly.",
-      "technologiesUsed": "HTML, CSS, TS, AngularI",
-      "projectDate": "2024-07-14"
+      "githubLink": "https://github.com/rony9707/AURA",
+      "projectURL": "https://aura-842d8.web.app/",
+      "description": "A simple bookmarking app to make navigation easier in your browser. You can add your favourite websites and can access them easily and also have buttons to copy.",
+      "technologiesUsed": "Angular, HTML, CSS, TS",
+      "projectDate": "2026-04-09"
     },
     {
       "type": "NPM Package",
@@ -202,7 +158,11 @@
       "location": "Kolkata, India",
       "duration": "2025 August - Present",
       "responsibilities": [
-        " I am certified in \n  <u><b><a \n    href=\"https://certificates.dev/angular/certificates/a03a1468-3277-4123-a7ff-39968cdcc3ee\" \n    target=\"_blank\" \n    rel=\"noopener noreferrer\"\n  >\n    Mid-Level Angular Developer\n  </a></u></b> from <u><b><a href=\"https://certificates.dev\" target=\"_blank\" rel=\"noopener noreferrer\">\n  certificates.dev\n</a></u></b>"
+        "Contributed to the development and enhancement of a SWIFT messaging system UI, delivering reliable and business-focused frontend solutions.",
+        "Successfully upgraded the Angular application from version 16 to 21, improving framework compatibility, maintainability, and application performance.",
+        "Achieved 80% unit test coverage across all four key metrics: Line, Branch, Function, and Statement Coverage, improving application reliability and code quality.",
+        "Optimized application SEO to improve search engine visibility and overall discoverability.",
+        "Identified and resolved SonarQube issues, addressing code quality, maintainability, and potential security vulnerabilities."
       ]
     }
   ],

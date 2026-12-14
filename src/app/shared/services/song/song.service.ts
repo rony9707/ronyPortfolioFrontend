@@ -3,7 +3,6 @@ import { BehaviorSubject } from 'rxjs';
 import swal from 'sweetalert2';
 import { lyrics as lyrics0 } from '../../../../../public/assets/lyrics/0';
 import { lyrics as lyrics1 } from '../../../../../public/assets/lyrics/1';
-import { lyrics as lyrics2 } from '../../../../../public/assets/lyrics/2';
 import { lyrics as lyrics3 } from '../../../../../public/assets/lyrics/3';
 import { lyrics as lyrics4 } from '../../../../../public/assets/lyrics/4';
 
@@ -32,7 +31,7 @@ export class SongService implements OnDestroy {
 
   private parsedLyrics: { time: number; text: string }[] = [];
 
-  private allLyrics = [lyrics0, lyrics1, lyrics2, lyrics3, lyrics4];
+  private allLyrics = [lyrics0, lyrics1, '', lyrics3, lyrics4];
 
   constructor() {
     this.audio.crossOrigin = 'anonymous';
@@ -107,6 +106,8 @@ export class SongService implements OnDestroy {
 
     if (lyric) {
       this.currentLyric.next(lyric.text);
+    } else {
+      this.currentLyric.next('');
     }
   }
 

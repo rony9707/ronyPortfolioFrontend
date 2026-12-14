@@ -16,7 +16,17 @@
 
   <div class="portfolio-main">
     @for(portfolio of filteredPortfolios(); track portfolio) {
-      <app-portfolio-template [MyPortfolio]="portfolio"></app-portfolio-template>
+      <app-portfolio-template
+        [MyPortfolio]="portfolio"
+        (portfolioSelected)="openPortfolio($event)"
+      ></app-portfolio-template>
     }
   </div>
+
+  @if (selectedPortfolio(); as portfolio) {
+    <app-selected-project
+      [portfolio]="portfolio"
+      (closed)="closePortfolio()"
+    ></app-selected-project>
+  }
 </div>

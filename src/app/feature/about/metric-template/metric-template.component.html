@@ -10,8 +10,8 @@
   @if (metric()?.description == "Certificates Earned") {
     <div class="certificates-container">
       @for (certificate of agnibhaData()?.certificates; track certificate) {
-        <a [href]="certificate" target="_blank">
-          <img [src]="certificate" alt="certificate" class="certificate-img" />
+        <a [href]="certificate" target="_blank" rel="noopener noreferrer" [attr.aria-label]="'View certificate ' + ($index + 1)">
+          <img [src]="certificate" [alt]="'Certificate ' + ($index + 1)" class="certificate-img" />
         </a>
       }
     </div>

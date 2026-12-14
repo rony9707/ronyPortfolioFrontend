@@ -1,7 +1,18 @@
-<div class="portfolio-item fade-in" appIntersectionObserver>
+<button
+  type="button"
+  class="portfolio-item fade-in"
+  appIntersectionObserver
+  (click)="openPortfolio()"
+  [attr.aria-label]="'Open ' + (MyPortfolio?.projectName ?? 'portfolio')"
+>
   <div class="portfolio-hover-effect">
     {{MyPortfolio?.projectName}}
   </div>
-  <img rel="prefetch" loading="lazy" [src]="MyPortfolio?.imageLink" [alt]="MyPortfolio?.description" class="portfolio-image"
-    [alt]="MyPortfolio?.projectName">
-</div>
+  <img
+    rel="prefetch"
+    loading="lazy"
+    [src]="MyPortfolio?.imageLink"
+    [alt]="MyPortfolio?.projectName"
+    class="portfolio-image"
+  />
+</button>

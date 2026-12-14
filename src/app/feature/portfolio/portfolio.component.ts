@@ -3,6 +3,8 @@ import { SectionTitleComponent } from '../../shared/components/section-title/sec
 import { IntersectionObserverDirective } from '../../shared/directive/intersection-observer.directive';
 import { PortfolioTemplateComponent } from './portfolio-template/portfolio-template.component';
 import { AgnibhaDataService } from '../../core/services/agnibhaData/agnibha-data.service';
+import { Portfolio } from '../../shared/interface/IAgnibhaProfile.interface';
+import { SelectedProjectComponent } from './selected-project/selected-project.component';
 
 @Component({
   selector: 'app-portfolio',
@@ -11,6 +13,7 @@ import { AgnibhaDataService } from '../../core/services/agnibhaData/agnibha-data
     SectionTitleComponent,
     IntersectionObserverDirective,
     PortfolioTemplateComponent,
+    SelectedProjectComponent,
   ],
   templateUrl: './portfolio.component.html',
   styleUrl: './portfolio.component.css',
@@ -18,6 +21,7 @@ import { AgnibhaDataService } from '../../core/services/agnibhaData/agnibha-data
 export class PortfolioComponent {
   readonly portfolios = inject(AgnibhaDataService).portfolios;
   selectedType = signal<'All' | string>('All');
+  selectedPortfolio = signal<Portfolio | null>(null);
 
   uniqueTypes = computed(() => {
     const types = this.portfolios().map((p) => p.type);
@@ -32,5 +36,13 @@ export class PortfolioComponent {
 
   filterPortfolios(type: string) {
     this.selectedType.set(type);
+  }
+
+  openPortfolio(portfolio: Portfolio): void {
+    this.selectedPortfolio.set(portfolio);
+  }
+
+  closePortfolio(): void {
+    this.selectedPortfolio.set(null);
   }
 }

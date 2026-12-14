@@ -4,6 +4,9 @@
   transition: .3s ease-in;
   padding: 50% 0 50% 0;
   position: relative;
+  width: 100%;
+  border: 0;
+  background: transparent;
 }
 
 .portfolio-image {

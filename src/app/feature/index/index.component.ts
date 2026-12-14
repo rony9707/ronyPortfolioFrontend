@@ -9,7 +9,11 @@ import { AgnibhaDataService } from '../../core/services/agnibhaData/agnibha-data
   styleUrl: './index.component.css',
 })
 export class IndexComponent {
+  private readonly dataService = inject(AgnibhaDataService);
+
   readonly videoBg = computed(
-    () => inject(AgnibhaDataService).info()[12]?.value ?? '',
+    () =>
+      this.dataService.info().find((item) => item.key === 'videoBG')?.value ??
+      '',
   );
 }

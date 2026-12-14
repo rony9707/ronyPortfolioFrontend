@@ -1,0 +1,80 @@
+<div class="project-backdrop" (click)="close()" role="presentation">
+  <section
+    class="project-dialog"
+    role="dialog"
+    aria-modal="true"
+    [attr.aria-label]="portfolio.projectName + ' details'"
+    (click)="$event.stopPropagation()"
+  >
+    <button type="button" class="close-button" (click)="close()" aria-label="Close portfolio details">
+      <span aria-hidden="true">&times;</span>
+    </button>
+
+    <div class="project-visual">
+      <img [src]="portfolio.imageLink" [alt]="portfolio.projectName" />
+      <span class="type-badge">{{ portfolio.type }}</span>
+    </div>
+
+    <div class="project-content">
+      <div class="project-heading">
+        <div>
+          <span class="project-kicker">Portfolio project</span>
+          <h2>{{ portfolio.projectName }}</h2>
+        </div>
+        <span class="status-badge">
+          <span class="status-dot"></span>
+          {{ portfolio.progress }}
+        </span>
+      </div>
+
+      <p class="project-description">{{ portfolio.description }}</p>
+
+      <div class="detail-grid">
+        <div class="detail-item">
+          <span class="detail-label">Project date</span>
+          <strong>{{ portfolio.projectDate | date:'MMMM d, yyyy' }}</strong>
+        </div>
+        <div class="detail-item">
+          <span class="detail-label">Category</span>
+          <strong>{{ portfolio.type }}</strong>
+        </div>
+      </div>
+
+      <div class="technology-section">
+        <span class="detail-label">Technologies used</span>
+        <div class="technology-list">
+          @for (technology of technologies(); track technology) {
+            <span class="technology-chip">{{ technology }}</span>
+          }
+        </div>
+      </div>
+
+      @if (portfolio.npmInstallCMD) {
+        <div class="install-command">
+          <code>{{ portfolio.npmInstallCMD }}</code>
+          <button type="button" (click)="copyInstallCommand()">
+            {{ copied() ? 'Copied!' : 'Copy' }}
+          </button>
+        </div>
+      }
+
+      <div class="project-actions">
+        @if (portfolio.projectURL) {
+          <a [href]="portfolio.projectURL" target="_blank" rel="noopener noreferrer" class="primary-action">
+            View live project
+          </a>
+        }
+        @if (portfolio.githubLink) {
+          <a [href]="portfolio.githubLink" target="_blank" rel="noopener noreferrer" class="secondary-action">
+            GitHub
+          </a>
+        }
+        @if (portfolio.npmLink) {
+          <a [href]="portfolio.npmLink" target="_blank" rel="noopener noreferrer" class="secondary-action">
+            View on npm
+          </a>
+        }
+      </div>
+    </div>
+  </section>
+</div>
