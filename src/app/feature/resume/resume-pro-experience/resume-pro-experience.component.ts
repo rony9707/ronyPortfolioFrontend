@@ -1,5 +1,5 @@
 import { animate, state, style, transition, trigger } from '@angular/animations'
-import { CommonModule } from '@angular/common'
+
 import { Component, Input, OnInit } from '@angular/core'
 import { Experience } from '../../../shared/interface/IAgnibhaProfile.interface'
 import { DownloadResumeComponent } from '../download-resume/download-resume.component'
@@ -9,11 +9,10 @@ import { ExperienceTimelineComponentComponent } from './experience-timeline-comp
 @Component({
     selector: 'app-resume-pro-experience',
     imports: [
-        CommonModule,
-        DownloadResumeComponent,
-        IntersectionObserverDirective,
-        ExperienceTimelineComponentComponent
-    ],
+    DownloadResumeComponent,
+    IntersectionObserverDirective,
+    ExperienceTimelineComponentComponent
+],
     templateUrl: './resume-pro-experience.component.html',
     styleUrl: './resume-pro-experience.component.css',
     animations: [
