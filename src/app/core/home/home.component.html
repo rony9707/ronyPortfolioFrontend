@@ -74,30 +74,30 @@
     }
 
     @defer {
-      <!-- Interests Section -->
-      <article #interestsSection class="pt-10 pb-10 even" id="interestsSection">
-        <app-interests></app-interests>
-      </article>
-    }
-
-    @defer {
       <!-- Skills Section -->
-      <article class="pt-10 pb-10 odd">
+      <article class="pt-10 pb-10 even">
         <app-skills></app-skills>
       </article>
     }
 
     @defer {
       <!-- Resume Section -->
-      <article #resumeSection class="pt-10 pb-10 even" id="resumeSection">
+      <article #resumeSection class="pt-10 pb-10 odd" id="resumeSection">
         <app-resume></app-resume>
       </article>
     }
 
     @defer {
       <!-- Portfolio Section -->
-      <article #portfolioSection class="pt-10 pb-10 odd" id="portfolioSection">
+      <article #portfolioSection class="pt-10 pb-10 even" id="portfolioSection">
         <app-portfolio></app-portfolio>
+      </article>
+    }
+
+    @defer {
+      <!-- Interests Section -->
+      <article #interestsSection class="pt-10 pb-10 odd" id="interestsSection">
+        <app-interests></app-interests>
       </article>
     }
 
