@@ -3,9 +3,8 @@ import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { IntersectionObserverDirective } from './intersection-observer.directive';
 
 @Component({
-  template: `<div appIntersectionObserver></div>`,
-  standalone: true,
-  imports: [IntersectionObserverDirective]
+    template: `<div appIntersectionObserver></div>`,
+    imports: [IntersectionObserverDirective]
 })
 class TestComponent {}
 

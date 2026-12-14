@@ -21,18 +21,17 @@ import { NextComponent } from '../../shared/components/next/next.component';
 import { PauseComponent } from '../../shared/components/pause/pause.component';
 import { AgnibhaDataService } from '../../core/services/agnibhaData/agnibha-data.service';
 @Component({
-  selector: 'app-interests',
-  standalone: true,
-  imports: [
-    SectionTitleComponent,
-    IntersectionObserverDirective,
-    CommonModule,
-    NextComponent,
-    PauseComponent,
-  ],
-  templateUrl: './interests.component.html',
-  styleUrl: './interests.component.css',
-  changeDetection: ChangeDetectionStrategy.OnPush,
+    selector: 'app-interests',
+    imports: [
+        SectionTitleComponent,
+        IntersectionObserverDirective,
+        CommonModule,
+        NextComponent,
+        PauseComponent,
+    ],
+    templateUrl: './interests.component.html',
+    styleUrl: './interests.component.css',
+    changeDetection: ChangeDetectionStrategy.OnPush
 })
 export class InterestsComponent implements OnInit, AfterViewInit, OnDestroy {
   interests = [

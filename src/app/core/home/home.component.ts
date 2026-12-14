@@ -24,25 +24,24 @@ import { FooterComponent } from '../../feature/footer/footer.component';
 import { AsyncPipe, NgClass } from '@angular/common';
 
 @Component({
-  selector: 'app-home',
-  standalone: true,
-  imports: [
-    IndexComponent,
-    AboutComponent,
-    PortfolioComponent,
-    ResumeComponent,
-    ContactmeComponent,
-    SidebarComponent,
-    SkillsComponent,
-    InterestsComponent,
-    CloseComponent,
-    FooterComponent,
-    NgClass,
-    AsyncPipe,
-  ],
-  templateUrl: './home.component.html',
-  styleUrl: './home.component.css',
-  changeDetection: ChangeDetectionStrategy.OnPush,
+    selector: 'app-home',
+    imports: [
+        IndexComponent,
+        AboutComponent,
+        PortfolioComponent,
+        ResumeComponent,
+        ContactmeComponent,
+        SidebarComponent,
+        SkillsComponent,
+        InterestsComponent,
+        CloseComponent,
+        FooterComponent,
+        NgClass,
+        AsyncPipe,
+    ],
+    templateUrl: './home.component.html',
+    styleUrl: './home.component.css',
+    changeDetection: ChangeDetectionStrategy.OnPush
 })
 export class HomeComponent implements AfterViewInit, OnDestroy {
   activeSection = signal<string>('indexSection');

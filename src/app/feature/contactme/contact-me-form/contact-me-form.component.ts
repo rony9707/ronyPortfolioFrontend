@@ -14,16 +14,15 @@ import { BackendService } from '../../../shared/services/backend/backend.service
 import { NgClass } from '@angular/common';
 
 @Component({
-  selector: 'app-contact-me-form',
-  standalone: true,
-  imports: [
-    NgClass,
-    FormsModule,
-    ReactiveFormsModule,
-    IntersectionObserverDirective,
-  ],
-  templateUrl: './contact-me-form.component.html',
-  styleUrl: './contact-me-form.component.css',
+    selector: 'app-contact-me-form',
+    imports: [
+        NgClass,
+        FormsModule,
+        ReactiveFormsModule,
+        IntersectionObserverDirective,
+    ],
+    templateUrl: './contact-me-form.component.html',
+    styleUrl: './contact-me-form.component.css'
 })
 export class ContactMeFormComponent {
   @ViewChildren('inputField') inputFields: QueryList<ElementRef> | undefined;

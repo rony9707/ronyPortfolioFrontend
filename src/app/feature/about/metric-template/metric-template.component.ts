@@ -12,12 +12,11 @@ import { IntersectionObserverDirective } from '../../../shared/directive/interse
 import { AgnibhaDataService } from '../../../core/services/agnibhaData/agnibha-data.service';
 
 @Component({
-  selector: 'app-metric-template',
-  standalone: true,
-  imports: [IntersectionObserverDirective],
-  templateUrl: './metric-template.component.html',
-  styleUrl: './metric-template.component.css',
-  changeDetection: ChangeDetectionStrategy.OnPush,
+    selector: 'app-metric-template',
+    imports: [IntersectionObserverDirective],
+    templateUrl: './metric-template.component.html',
+    styleUrl: './metric-template.component.css',
+    changeDetection: ChangeDetectionStrategy.OnPush
 })
 export class MetricTemplateComponent implements AfterViewInit {
   metric = input<Metric>();

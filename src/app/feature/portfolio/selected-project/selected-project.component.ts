@@ -3,11 +3,10 @@ import { Component, EventEmitter, HostListener, Input, OnDestroy, OnInit, Output
 import { Portfolio } from '../../../shared/interface/IAgnibhaProfile.interface';
 
 @Component({
-  selector: 'app-selected-project',
-  standalone: true,
-  imports: [CommonModule, DatePipe],
-  templateUrl: './selected-project.component.html',
-  styleUrl: './selected-project.component.css'
+    selector: 'app-selected-project',
+    imports: [CommonModule, DatePipe],
+    templateUrl: './selected-project.component.html',
+    styleUrl: './selected-project.component.css'
 })
 export class SelectedProjectComponent implements OnInit, OnDestroy {
   @Input({ required: true }) portfolio!: Portfolio;

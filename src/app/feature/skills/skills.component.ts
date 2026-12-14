@@ -5,16 +5,15 @@ import { SkillTemplateComponent } from './skill-template/skill-template.componen
 import { AgnibhaDataService } from '../../core/services/agnibhaData/agnibha-data.service';
 
 @Component({
-  selector: 'app-skills',
-  standalone: true,
-  imports: [
-    SectionTitleComponent,
-    IntersectionObserverDirective,
-    SkillTemplateComponent,
-  ],
-  templateUrl: './skills.component.html',
-  styleUrl: './skills.component.css',
-  changeDetection: ChangeDetectionStrategy.OnPush,
+    selector: 'app-skills',
+    imports: [
+        SectionTitleComponent,
+        IntersectionObserverDirective,
+        SkillTemplateComponent,
+    ],
+    templateUrl: './skills.component.html',
+    styleUrl: './skills.component.css',
+    changeDetection: ChangeDetectionStrategy.OnPush
 })
 export class SkillsComponent {
   readonly skills = inject(AgnibhaDataService).skills;

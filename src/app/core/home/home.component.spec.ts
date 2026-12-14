@@ -130,6 +130,7 @@ const mockUser:IAgnibhaProfile = {
       "percentage": 60
     }
   ],
+  "certificates": [],
   "portfolios": [
     {
       "type": "Project",

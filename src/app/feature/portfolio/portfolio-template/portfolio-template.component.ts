@@ -3,11 +3,10 @@ import { Portfolio } from '../../../shared/interface/IAgnibhaProfile.interface';
 import { IntersectionObserverDirective } from '../../../shared/directive/intersection-observer.directive';
 
 @Component({
-  selector: 'app-portfolio-template',
-  standalone: true,
-  imports: [IntersectionObserverDirective],
-  templateUrl: './portfolio-template.component.html',
-  styleUrl: './portfolio-template.component.css'
+    selector: 'app-portfolio-template',
+    imports: [IntersectionObserverDirective],
+    templateUrl: './portfolio-template.component.html',
+    styleUrl: './portfolio-template.component.css'
 })
 export class PortfolioTemplateComponent {
   @Input() MyPortfolio?: Portfolio;

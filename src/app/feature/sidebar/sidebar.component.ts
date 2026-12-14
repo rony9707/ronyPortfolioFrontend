@@ -12,12 +12,11 @@ import { NavigationButtonsComponent } from './navigation-buttons/navigation-butt
 import { AgnibhaDataService } from '../../core/services/agnibhaData/agnibha-data.service';
 
 @Component({
-  selector: 'app-sidebar',
-  standalone: true,
-  imports: [ProfileInformationComponent, NavigationButtonsComponent],
-  templateUrl: './sidebar.component.html',
-  styleUrl: './sidebar.component.css',
-  changeDetection: ChangeDetectionStrategy.OnPush,
+    selector: 'app-sidebar',
+    imports: [ProfileInformationComponent, NavigationButtonsComponent],
+    templateUrl: './sidebar.component.html',
+    styleUrl: './sidebar.component.css',
+    changeDetection: ChangeDetectionStrategy.OnPush
 })
 export class SidebarComponent {
   activeSection = input<string>('indexSection');

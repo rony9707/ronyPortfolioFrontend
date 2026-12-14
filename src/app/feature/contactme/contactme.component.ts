@@ -6,16 +6,15 @@ import { ContactMeFormComponent } from './contact-me-form/contact-me-form.compon
 import { AgnibhaDataService } from '../../core/services/agnibhaData/agnibha-data.service';
 
 @Component({
-  selector: 'app-contactme',
-  standalone: true,
-  imports: [
-    SectionTitleComponent,
-    IntersectionObserverDirective,
-    AddressComponent,
-    ContactMeFormComponent,
-  ],
-  templateUrl: './contactme.component.html',
-  styleUrl: './contactme.component.css',
+    selector: 'app-contactme',
+    imports: [
+        SectionTitleComponent,
+        IntersectionObserverDirective,
+        AddressComponent,
+        ContactMeFormComponent,
+    ],
+    templateUrl: './contactme.component.html',
+    styleUrl: './contactme.component.css'
 })
 export class ContactmeComponent {
   readonly agnibhaData = inject(AgnibhaDataService).profile;

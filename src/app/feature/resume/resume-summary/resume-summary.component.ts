@@ -4,11 +4,10 @@ import { IntersectionObserverDirective } from '../../../shared/directive/interse
 import { AgnibhaDataService } from '../../../core/services/agnibhaData/agnibha-data.service';
 
 @Component({
-  selector: 'app-resume-summary',
-  standalone: true,
-  imports: [IntersectionObserverDirective],
-  templateUrl: './resume-summary.component.html',
-  styleUrl: './resume-summary.component.css',
+    selector: 'app-resume-summary',
+    imports: [IntersectionObserverDirective],
+    templateUrl: './resume-summary.component.html',
+    styleUrl: './resume-summary.component.css'
 })
 export class ResumeSummaryComponent {
   readonly agnibhaData = inject(AgnibhaDataService).profile;

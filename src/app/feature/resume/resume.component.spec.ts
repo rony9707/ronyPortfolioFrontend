@@ -2,6 +2,7 @@ import { ComponentFixture, TestBed } from '@angular/core/testing';
 
 import { ResumeComponent } from './resume.component';
 import { provideHttpClient } from '@angular/common/http';
+import { provideNoopAnimations } from '@angular/platform-browser/animations';
 
 describe('ResumeComponent', () => {
   let component: ResumeComponent;
@@ -10,7 +11,7 @@ describe('ResumeComponent', () => {
   beforeEach(async () => {
     await TestBed.configureTestingModule({
       imports: [ResumeComponent],
-      providers: [provideHttpClient()]
+      providers: [provideHttpClient(), provideNoopAnimations()]
     })
       .compileComponents();
 

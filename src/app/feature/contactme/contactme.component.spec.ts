@@ -1,4 +1,5 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
+import { provideHttpClient } from '@angular/common/http';
 
 import { ContactmeComponent } from './contactme.component';
 
@@ -8,7 +9,8 @@ describe('ContactmeComponent', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [ContactmeComponent]
+      imports: [ContactmeComponent],
+      providers: [provideHttpClient()]
     })
       .compileComponents();
 

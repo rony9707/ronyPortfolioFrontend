@@ -13,18 +13,17 @@ import { CommonService } from '../../shared/services/common/common.service';
 import { AgnibhaDataService } from '../../core/services/agnibhaData/agnibha-data.service';
 
 @Component({
-  selector: 'app-about',
-  standalone: true,
-  imports: [
-    SectionTitleComponent,
-    DatePipe,
-    CalculateAgePipe,
-    IntersectionObserverDirective,
-    MetricTemplateComponent,
-  ],
-  templateUrl: './about.component.html',
-  styleUrl: './about.component.css',
-  changeDetection: ChangeDetectionStrategy.OnPush,
+    selector: 'app-about',
+    imports: [
+        SectionTitleComponent,
+        DatePipe,
+        CalculateAgePipe,
+        IntersectionObserverDirective,
+        MetricTemplateComponent,
+    ],
+    templateUrl: './about.component.html',
+    styleUrl: './about.component.css',
+    changeDetection: ChangeDetectionStrategy.OnPush
 })
 export class AboutComponent implements OnInit {
   website: string = window.location.origin;

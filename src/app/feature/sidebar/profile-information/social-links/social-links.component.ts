@@ -2,12 +2,11 @@ import { ChangeDetectionStrategy, Component, input } from '@angular/core';
 import { SocialLink } from '../../../../shared/interface/IAgnibhaProfile.interface';
 
 @Component({
-  selector: 'app-social-links',
-  standalone: true,
-  imports: [],
-  templateUrl: './social-links.component.html',
-  styleUrl: './social-links.component.css',
-  changeDetection:ChangeDetectionStrategy.OnPush
+    selector: 'app-social-links',
+    imports: [],
+    templateUrl: './social-links.component.html',
+    styleUrl: './social-links.component.css',
+    changeDetection: ChangeDetectionStrategy.OnPush
 })
 export class SocialLinksComponent {
 

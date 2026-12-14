@@ -5,23 +5,22 @@ import { IntersectionObserverDirective } from '../../../shared/directive/interse
 
 
 @Component({
-  selector: 'app-skill-template',
-  standalone: true,
-  imports: [IntersectionObserverDirective],
-  templateUrl: './skill-template.component.html',
-  styleUrl: './skill-template.component.css',
-  animations: [
-    trigger('progressAnimation', [
-      state('start', style({
-        width: '0%'
-      })),
-      state('end', style({
-        width: '{{ widthValue }}%'
-      }), { params: { widthValue: 0 } }),
-      transition('start => end', animate('1s'))
-    ])
-  ],
-  changeDetection:ChangeDetectionStrategy.OnPush
+    selector: 'app-skill-template',
+    imports: [IntersectionObserverDirective],
+    templateUrl: './skill-template.component.html',
+    styleUrl: './skill-template.component.css',
+    animations: [
+        trigger('progressAnimation', [
+            state('start', style({
+                width: '0%'
+            })),
+            state('end', style({
+                width: '{{ widthValue }}%'
+            }), { params: { widthValue: 0 } }),
+            transition('start => end', animate('1s'))
+        ])
+    ],
+    changeDetection: ChangeDetectionStrategy.OnPush
 })
 export class SkillTemplateComponent implements AfterViewInit {
 

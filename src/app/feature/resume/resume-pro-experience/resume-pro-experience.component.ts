@@ -7,39 +7,32 @@ import { IntersectionObserverDirective } from '../../../shared/directive/interse
 import { ExperienceTimelineComponentComponent } from './experience-timeline-component/experience-timeline-component.component'
 
 @Component({
-  selector: 'app-resume-pro-experience',
-  standalone: true,
-  imports: [
-    CommonModule,
-    DownloadResumeComponent,
-    IntersectionObserverDirective,
-    ExperienceTimelineComponentComponent
-  ],
-  templateUrl: './resume-pro-experience.component.html',
-  styleUrl: './resume-pro-experience.component.css',
-  animations: [
-    trigger('slideToggle', [
-      state(
-        'closed',
-        style({
-          height: '0px',
-          overflow: 'hidden',
-          padding: '0 10px'
-        })
-      ),
-      state(
-        'open',
-        style({
-          height: '*',
-          overflow: 'hidden',
-          padding: '10px'
-        })
-      ),
-      transition('closed <=> open', [
-        animate('300ms cubic-bezier(0.4, 0.0, 0.2, 1)')
-      ])
-    ])
-  ]
+    selector: 'app-resume-pro-experience',
+    imports: [
+        CommonModule,
+        DownloadResumeComponent,
+        IntersectionObserverDirective,
+        ExperienceTimelineComponentComponent
+    ],
+    templateUrl: './resume-pro-experience.component.html',
+    styleUrl: './resume-pro-experience.component.css',
+    animations: [
+        trigger('slideToggle', [
+            state('closed', style({
+                height: '0px',
+                overflow: 'hidden',
+                padding: '0 10px'
+            })),
+            state('open', style({
+                height: '*',
+                overflow: 'hidden',
+                padding: '10px'
+            })),
+            transition('closed <=> open', [
+                animate('300ms cubic-bezier(0.4, 0.0, 0.2, 1)')
+            ])
+        ])
+    ]
 })
 export class ResumeProExperienceComponent implements OnInit {
   @Input()

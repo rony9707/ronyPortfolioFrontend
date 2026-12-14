@@ -5,11 +5,10 @@ import { DomSanitizer, SafeResourceUrl } from '@angular/platform-browser';
 import { AgnibhaDataService } from '../../../core/services/agnibhaData/agnibha-data.service';
 
 @Component({
-  selector: 'app-address',
-  standalone: true,
-  imports: [IntersectionObserverDirective],
-  templateUrl: './address.component.html',
-  styleUrl: './address.component.css',
+    selector: 'app-address',
+    imports: [IntersectionObserverDirective],
+    templateUrl: './address.component.html',
+    styleUrl: './address.component.css'
 })
 export class AddressComponent {
   //Decleare Properties here

@@ -4,11 +4,10 @@ import { NgStyle } from '@angular/common'
 
 
 @Component({
-  selector: 'app-experience-timeline-component',
-  standalone: true,
-  imports: [NgStyle],
-  templateUrl: './experience-timeline-component.component.html',
-  styleUrl: './experience-timeline-component.component.css'
+    selector: 'app-experience-timeline-component',
+    imports: [NgStyle],
+    templateUrl: './experience-timeline-component.component.html',
+    styleUrl: './experience-timeline-component.component.css'
 })
 export class ExperienceTimelineComponentComponent {
   @Input() experiences: Experience[] = []

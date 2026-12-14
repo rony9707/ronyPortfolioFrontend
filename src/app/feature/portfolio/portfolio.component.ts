@@ -7,16 +7,15 @@ import { Portfolio } from '../../shared/interface/IAgnibhaProfile.interface';
 import { SelectedProjectComponent } from './selected-project/selected-project.component';
 
 @Component({
-  selector: 'app-portfolio',
-  standalone: true,
-  imports: [
-    SectionTitleComponent,
-    IntersectionObserverDirective,
-    PortfolioTemplateComponent,
-    SelectedProjectComponent,
-  ],
-  templateUrl: './portfolio.component.html',
-  styleUrl: './portfolio.component.css',
+    selector: 'app-portfolio',
+    imports: [
+        SectionTitleComponent,
+        IntersectionObserverDirective,
+        PortfolioTemplateComponent,
+        SelectedProjectComponent,
+    ],
+    templateUrl: './portfolio.component.html',
+    styleUrl: './portfolio.component.css'
 })
 export class PortfolioComponent {
   readonly portfolios = inject(AgnibhaDataService).portfolios;

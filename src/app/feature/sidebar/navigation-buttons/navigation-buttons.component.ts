@@ -3,12 +3,11 @@ import { SectionScrollService } from '../../../core/services/sectionScroll/secti
 import { CommonModule } from '@angular/common';
 
 @Component({
-  selector: 'app-navigation-buttons',
-  standalone: true,
-  imports: [CommonModule],
-  templateUrl: './navigation-buttons.component.html',
-  styleUrl: './navigation-buttons.component.css',
-  changeDetection:ChangeDetectionStrategy.OnPush
+    selector: 'app-navigation-buttons',
+    imports: [CommonModule],
+    templateUrl: './navigation-buttons.component.html',
+    styleUrl: './navigation-buttons.component.css',
+    changeDetection: ChangeDetectionStrategy.OnPush
 })
 export class NavigationButtonsComponent {
 

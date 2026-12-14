@@ -7,17 +7,16 @@ import { IntersectionObserverDirective } from '../../shared/directive/intersecti
 import { AgnibhaDataService } from '../../core/services/agnibhaData/agnibha-data.service';
 
 @Component({
-  selector: 'app-resume',
-  standalone: true,
-  imports: [
-    SectionTitleComponent,
-    ResumeSummaryComponent,
-    ResumeEducationComponent,
-    ResumeProExperienceComponent,
-    IntersectionObserverDirective,
-  ],
-  templateUrl: './resume.component.html',
-  styleUrl: './resume.component.css',
+    selector: 'app-resume',
+    imports: [
+        SectionTitleComponent,
+        ResumeSummaryComponent,
+        ResumeEducationComponent,
+        ResumeProExperienceComponent,
+        IntersectionObserverDirective,
+    ],
+    templateUrl: './resume.component.html',
+    styleUrl: './resume.component.css'
 })
 export class ResumeComponent {
   private dataService = inject(AgnibhaDataService);
