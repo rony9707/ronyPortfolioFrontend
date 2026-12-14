@@ -1,4 +1,8 @@
 <main class="flex flex-row h-screen relative">
+  <div class="scroll-progress-track xl:hidden" aria-hidden="true">
+    <div class="scroll-progress-bar" [style.width.%]="scrollProgress()"></div>
+  </div>
+
   <!-- Hamburger -->
   <!-- Hamburger -->
   <section

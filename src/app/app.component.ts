@@ -1,4 +1,11 @@
-import { Component, inject, OnDestroy, OnInit, signal } from '@angular/core';
+import {
+  Component,
+  inject,
+  OnDestroy,
+  OnInit,
+  signal,
+  AfterViewInit,
+} from '@angular/core';
 import { Meta } from '@angular/platform-browser';
 import {
   Event,
@@ -10,12 +17,12 @@ import {
 import { Subscription } from 'rxjs';
 
 @Component({
-    selector: 'app-root',
-    imports: [RouterOutlet],
-    templateUrl: './app.component.html',
-    styleUrl: './app.component.css'
+  selector: 'app-root',
+  imports: [RouterOutlet],
+  templateUrl: './app.component.html',
+  styleUrl: './app.component.css',
 })
-export class AppComponent  implements OnInit, OnDestroy{
+export class AppComponent implements OnInit, AfterViewInit, OnDestroy {
   //Declare Variables here--------------------------------
   showloader = signal(false);
   private routerSubscription?: Subscription;
@@ -23,26 +30,21 @@ export class AppComponent  implements OnInit, OnDestroy{
   private meta = inject(Meta);
 
   ngOnInit(): void {
-    //For Showing Loader
-    this.routerSubscription = this.router.events.subscribe(
-      (routerEvent: Event) => {
-        if (routerEvent instanceof NavigationStart) {
-          this.showloader.set(true);
-        }
-
-        if (routerEvent instanceof NavigationEnd) {
-          this.showloader.set(false);
-        }
-      },
-    );
-
     this.meta.addTags([
       {
         name: 'keywords',
-        content: 'Agnibha Chowdhury, Angular Developer, Web Developer, Portfolio, India',
+        content:
+          'Agnibha Chowdhury, Angular Developer, Web Developer, Portfolio, India',
       },
       { name: 'author', content: 'Agnibha Chowdhury' },
     ]);
+  }
+
+  ngAfterViewInit() {
+    const loader = document.getElementById('app-loader');
+    if (loader) {
+      loader.remove();
+    }
   }
 
   ngOnDestroy(): void {

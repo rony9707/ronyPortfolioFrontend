@@ -46,6 +46,7 @@ import { AsyncPipe, NgClass } from '@angular/common';
 export class HomeComponent implements AfterViewInit, OnDestroy {
   activeSection = signal<string>('indexSection');
   sidebarOpen = signal(false);
+  scrollProgress = signal(0);
   @ViewChild('scrollContainer') scrollContainer!: ElementRef<HTMLDivElement>;
   @ViewChild('indexSection') indexSection!: ElementRef;
   @ViewChild('aboutSection') aboutSection!: ElementRef;
@@ -112,6 +113,10 @@ export class HomeComponent implements AfterViewInit, OnDestroy {
   onScroll(): void {
     const container = this.scrollContainer?.nativeElement;
     const scrollTop = container?.scrollTop;
+    if (container) {
+      const scrollableHeight = container.scrollHeight - container.clientHeight;
+      this.scrollProgress.set(scrollableHeight > 0 ? (container.scrollTop / scrollableHeight) * 100 : 0);
+    }
 
     const sections = [
       { name: 'indexSection', ref: this.indexSection },

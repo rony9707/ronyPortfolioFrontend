@@ -22,3 +22,20 @@
   width: 100vw;
   cursor: default;
 }
+
+.scroll-progress-track {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 80;
+  width: 100%;
+  height: 3px;
+  background: rgba(255, 255, 255, 0.35);
+  pointer-events: none;
+}
+
+.scroll-progress-bar {
+  height: 100%;
+  background: var(--site-accent);
+  transition: width 80ms linear;
+}

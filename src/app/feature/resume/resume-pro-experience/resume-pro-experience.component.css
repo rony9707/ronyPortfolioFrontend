@@ -65,6 +65,9 @@
 }
 
 .accordion-body {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
   overflow: hidden;
   background-color: white;
   border-left: 1px solid #ccc;

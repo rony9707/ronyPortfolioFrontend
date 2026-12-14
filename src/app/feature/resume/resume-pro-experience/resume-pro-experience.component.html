@@ -17,7 +17,7 @@
     <div>{{ experience.duration }} | {{ experience.location }}</div>
   </div>
 
-  <div [@slideToggle]="isOpen(i) || isLast && openIndex === null ? 'open' : 'closed'" class="accordion-body fade-in"
+  <div [@slideToggle]="isOpen(i) || isLast && openIndex === null ? 'open' : 'closed'" class="accordion-body"
     (mouseenter)="hoveredIndex = i; updateActiveCompany()" (mouseleave)="hoveredIndex = null; updateActiveCompany()"
     appIntersectionObserver>
     <div class="accordion-content">

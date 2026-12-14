@@ -19,13 +19,15 @@ import { ExperienceTimelineComponentComponent } from './experience-timeline-comp
         trigger('slideToggle', [
             state('closed', style({
                 height: '0px',
-                overflow: 'hidden',
-                padding: '0 10px'
+                opacity: '0',
+                visibility: 'hidden',
+                overflow: 'hidden'
             })),
             state('open', style({
                 height: '*',
-                overflow: 'hidden',
-                padding: '10px'
+                opacity: '1',
+                visibility: 'visible',
+                overflow: 'hidden'
             })),
             transition('closed <=> open', [
                 animate('300ms cubic-bezier(0.4, 0.0, 0.2, 1)')
