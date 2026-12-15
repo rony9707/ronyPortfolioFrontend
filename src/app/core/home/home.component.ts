@@ -83,6 +83,8 @@ export class HomeComponent implements AfterViewInit, OnDestroy {
 
   //which section to navigate coming from "Navigation Button Component"--1
   scrollToSection(sectionName: string): void {
+    this.activeSection.set(sectionName);
+
     const sectionMap: Record<string, ElementRef> = {
       indexSection: this.indexSection,
       aboutSection: this.aboutSection,
@@ -123,6 +125,7 @@ export class HomeComponent implements AfterViewInit, OnDestroy {
       { name: 'aboutSection', ref: this.aboutSection },
       { name: 'resumeSection', ref: this.resumeSection },
       { name: 'portfolioSection', ref: this.portfolioSection },
+      { name: 'interestsSection', ref: this.interestsSection },
       { name: 'contactSection', ref: this.contactSection },
     ];
 

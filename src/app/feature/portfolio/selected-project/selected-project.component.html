@@ -1,4 +1,10 @@
-<div class="project-backdrop" (click)="close()" role="presentation">
+<div
+  class="project-backdrop"
+  (click)="close()"
+  (wheel)="$event.stopPropagation(); $event.preventDefault()"
+  (touchmove)="$event.stopPropagation(); $event.preventDefault()"
+  role="presentation"
+>
   <section
     class="project-dialog"
     role="dialog"

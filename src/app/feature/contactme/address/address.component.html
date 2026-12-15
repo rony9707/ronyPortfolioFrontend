@@ -53,7 +53,7 @@
     </div>
     <div class="ml-5 flex-grow flex flex-col justify-center">
       <div class="text-lg font-bold">Email</div>
-      <div class="text-sm break-words">
+      <div class="text-sm break-all">
         {{ agnibhaData()!.info[5].value }}
         <i
           (click)="commonService.copyToClipboard(agnibhaData()!.info[5].value)"

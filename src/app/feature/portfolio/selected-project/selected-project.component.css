@@ -1,7 +1,7 @@
 :host {
   position: fixed;
   inset: 0;
-  z-index: 1000;
+  z-index: 2147483647;
 }
 
 .project-backdrop {
@@ -11,8 +11,7 @@
   place-items: center;
   padding: 24px;
   box-sizing: border-box;
-  background: rgba(8, 15, 30, 0.72);
-  backdrop-filter: blur(10px);
+  background: #080f1e;
   animation: backdrop-in 180ms ease-out;
 }
 
@@ -26,6 +25,8 @@
   border: 1px solid rgba(255, 255, 255, 0.12);
   border-radius: 20px;
   background: #fff;
+  isolation: isolate;
+  opacity: 1;
   color: #172033;
   box-shadow: 0 24px 80px rgba(0, 0, 0, 0.38);
   animation: dialog-in 220ms cubic-bezier(.2, .75, .25, 1);

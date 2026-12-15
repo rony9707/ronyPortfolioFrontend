@@ -10,21 +10,42 @@
   >
     <!-- Music Indicator -->
     @if (songService.music_status()) {
-      <div class="music-indicator flex" (click)="goToMusic()">
-        <img
-          class="music-indicator__gif"
-          src="assets/images/giphy.gif"
-          width="48"
-          height="48"
-          alt="Music playing"
-        />
+      @if (songService.currentLyric | async; as currentLyric) {
         <div
-          class="music-indicator__lyrics"
-          role="status"
-          aria-live="polite"
-          [innerHTML]="songService.currentLyric | async"
-        ></div>
-      </div>
+          class="music-indicator flex"
+          [class.music-indicator--gif-only]="!currentLyric.trim()"
+          (click)="goToMusic()"
+        >
+          <img
+            class="music-indicator__gif"
+            src="assets/images/giphy.gif"
+            width="48"
+            height="48"
+            alt="Music playing"
+          />
+          @if (currentLyric.trim()) {
+            <div
+              class="music-indicator__lyrics"
+              role="status"
+              aria-live="polite"
+              [innerHTML]="currentLyric"
+            ></div>
+          }
+        </div>
+      } @else {
+        <div
+          class="music-indicator flex music-indicator--gif-only"
+          (click)="goToMusic()"
+        >
+          <img
+            class="music-indicator__gif"
+            src="assets/images/giphy.gif"
+            width="48"
+            height="48"
+            alt="Music playing"
+          />
+        </div>
+      }
     }
     <!-- Hamburger -->
     <div (click)="sidebarOpen.set(!sidebarOpen())" class="cursor-pointer">
@@ -49,7 +70,11 @@
       'xl:translate-x-0': true,
     }"
   >
-    <app-sidebar (closeSidebarEvent)="closeSidebar($event)"> </app-sidebar>
+    <app-sidebar
+      [activeSection]="activeSection()"
+      (closeSidebarEvent)="closeSidebar($event)"
+    >
+    </app-sidebar>
   </section>
 
   <!-- Scrollable Container -->
