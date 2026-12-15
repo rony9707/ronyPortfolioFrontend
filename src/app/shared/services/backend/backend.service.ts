@@ -6,7 +6,7 @@ import { catchError, Observable, throwError } from 'rxjs'
   providedIn: 'root'
 })
 export class BackendService {
-  private baseURL = 'https://rony-portfolio.vercel.app'
+  private baseURL = 'https://agnibha-portfolio-backend.vercel.app'
   private sentEmailURL = `${this.baseURL}/agnibha/sentEmail`
   private ConnectMesentEmailURL = `${this.baseURL}/agnibha/connetMesendEmail`
 
