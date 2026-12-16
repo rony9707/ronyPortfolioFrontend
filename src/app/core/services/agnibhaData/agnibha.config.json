@@ -76,10 +76,10 @@
     {
       "type": "Project",
       "projectName": "My Portfolio",
-      "imageLink": "https://ik.imagekit.io/4vbl4lvfh/portfolio/Images/projects/MyResume.JPG?updatedAt=1755505068610",
+      "imageLink": "assets/portfolio/agnibha9707.png",
       "progress": "Completed",
       "githubLink": "https://github.com/rony9707/MyPortfolioFrontend",
-      "projectURL": "https://my-portfolio-1b0d8.web.app",
+      "projectURL": "https://agnibha-9707.web.app/",
       "description": "This project is my portfolio website which has all my skills and my basic about me and has the ways to contact me.",
       "technologiesUsed": "Angular, HTML, CSS, TS, Node js, Express js, Mongo DB",
       "projectDate": "2024-06-08"
@@ -87,7 +87,7 @@
     {
       "type": "Project",
       "projectName": "AURA",
-      "imageLink": "https://ik.imagekit.io/4vbl4lvfh/portfolio/Images/projects/MyProjectNavigator.JPG?updatedAt=1755505068589",
+      "imageLink": "assets/portfolio/aura.png",
       "progress": "Completed",
       "githubLink": "https://github.com/rony9707/AURA",
       "projectURL": "https://aura-842d8.web.app/",
