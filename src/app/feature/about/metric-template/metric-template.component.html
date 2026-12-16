@@ -1,5 +1,5 @@
 <div
-  class="h-20 flex flex-col items-center space-y-1 fade-in relative"
+  class="min-h-20 h-auto flex flex-col items-center space-y-1 fade-in relative"
   appIntersectionObserver
 >
   <div class="flex items-center justify-left gap-3">
@@ -9,11 +9,41 @@
   <div class="text-lg text-center opacity-50">{{ metric()?.description }}</div>
   @if (metric()?.description == "Certificates Earned") {
     <div class="certificates-container">
-      @for (certificate of agnibhaData()?.certificates; track certificate) {
-        <a [href]="certificate" target="_blank" rel="noopener noreferrer" [attr.aria-label]="'View certificate ' + ($index + 1)">
-          <img [src]="certificate" [alt]="'Certificate ' + ($index + 1)" class="certificate-img" />
-        </a>
-      }
+      <button type="button" class="certificates-trigger" (click)="certificateDialog.showModal()">
+        View certificates
+      </button>
     </div>
+
+    <dialog #certificateDialog class="certificates-dialog" aria-labelledby="certificates-title">
+      <div class="certificates-dialog-header">
+        <div>
+          <span class="certificates-kicker">Credentials</span>
+          <h2 id="certificates-title">Certificates</h2>
+        </div>
+        <button
+          type="button"
+          class="certificate-dialog-close"
+          aria-label="Close certificates"
+          (click)="certificateDialog.close()"
+        >
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+
+      <div class="certificates-gallery">
+        @for (certificate of agnibhaData()?.certificates; track $index) {
+          <a
+            class="certificate-card"
+            [href]="certificate"
+            target="_blank"
+            rel="noopener noreferrer"
+            [attr.aria-label]="'Open certificate ' + ($index + 1) + ' in a new tab'"
+          >
+            <img [src]="certificate" [alt]="'Certificate ' + ($index + 1)" />
+            <span>Certificate {{ $index + 1 }}</span>
+          </a>
+        }
+      </div>
+    </dialog>
   }
 </div>

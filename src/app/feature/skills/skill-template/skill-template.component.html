@@ -1,6 +1,13 @@
 <div class="skill-template-main fade-in" #skillTemplate appIntersectionObserver>
   <div class="skill-template-info">
-    <div class="skill-template-description">{{skill()?.description}}</div>
+    <div class="skill-template-name">
+      <span class="skill-logo" aria-hidden="true">
+        @if (skill()?.logo) {
+          <img [src]="skill()?.logo" alt="" (error)="hideBrokenLogo($event)">
+        }
+      </span>
+      <div class="skill-template-description">{{skill()?.description}}</div>
+    </div>
     <div class="skill-template-percentage" #templatePercentage>{{ skill()?.percentage }}%</div>
   </div>
   <!-- This is the animated progress bar -->

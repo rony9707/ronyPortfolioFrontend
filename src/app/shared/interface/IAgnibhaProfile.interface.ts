@@ -11,6 +11,7 @@ export interface Skill {
   type: string;
   description: string;
   percentage: number;
+  logo?: string;
 }
 
 export interface Portfolio {

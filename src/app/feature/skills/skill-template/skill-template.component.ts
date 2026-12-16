@@ -59,4 +59,9 @@ export class SkillTemplateComponent implements AfterViewInit {
     this.widthValue.set(this.percentage());
     this.cdRef.detectChanges();
   }
+
+  hideBrokenLogo(event: Event): void {
+    const image = event.target as HTMLImageElement;
+    image.style.display = 'none';
+  }
 }
