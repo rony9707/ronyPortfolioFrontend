@@ -34,12 +34,17 @@
         @for (certificate of agnibhaData()?.certificates; track $index) {
           <a
             class="certificate-card"
-            [href]="certificate"
+            [href]="certificateTarget(certificate)"
             target="_blank"
             rel="noopener noreferrer"
             [attr.aria-label]="'Open certificate ' + ($index + 1) + ' in a new tab'"
           >
-            <img [src]="certificate" [alt]="'Certificate ' + ($index + 1)" />
+            <img
+              [src]="certificate"
+              [alt]="'Certificate ' + ($index + 1)"
+              [attr.width]="certificate.toLowerCase().endsWith('aws.png') ? 782 : 3508"
+              [attr.height]="certificate.toLowerCase().endsWith('aws.png') ? 541 : 2480"
+            />
             <span>Certificate {{ $index + 1 }}</span>
           </a>
         }

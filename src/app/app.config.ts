@@ -23,7 +23,9 @@ export const appConfig: ApplicationConfig = {
         const videoUrl =
           profile.info.find((item) => item.key === 'videoBG')?.value ?? '';
         const portfolioImages = profile.portfolios.map((item) => item.imageLink);
-        const certificateImages = profile.certificates;
+        const certificateImages = profile.certificates.filter(
+          (certificate) => !certificate.toLowerCase().split(/[?#]/)[0].endsWith('.pdf'),
+        );
         const profileImages = profile.info
           .filter((item) => item.key === 'pfp')
           .map((item) => item.value);

@@ -53,14 +53,14 @@
     },
     {
       "type": "certificatesEarned",
-      "count": 5,
+      "count": 2,
       "description": "Certificates Earned",
       "svgImage": "assets/SVG/certificate.svg"
     }
   ],
   "certificates": [
     "https://certificates.dev/.netlify/images?url=https:%2F%2Fapi.certificates.dev%2Fcertificates%2Fthumbnail%2Fa03a1468-3277-4123-a7ff-39968cdcc3ee.jpg",
-    "https://certificates.dev/.netlify/images?url=https:%2F%2Fapi.certificates.dev%2Fcertificates%2Fthumbnail%2Fa03a1468-3277-4123-a7ff-39968cdcc3ee.jpg"
+    "assets/aws.png"
   ],
   "skills": [
     { "type": "html", "description": "HTML", "percentage": 85, "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" },

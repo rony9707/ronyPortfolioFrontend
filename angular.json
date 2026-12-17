@@ -25,7 +25,12 @@
               },
               {
                 "glob": "robots.txt",
-                "input": "src/public",
+                "input": "src",
+                "output": "/"
+              },
+              {
+                "glob": "sitemap.xml",
+                "input": "src",
                 "output": "/"
               }
             ],

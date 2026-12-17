@@ -25,6 +25,12 @@ export class MetricTemplateComponent implements AfterViewInit {
 
   @ViewChild('metricCount', { static: false }) metricCount!: ElementRef;
 
+  certificateTarget(url: string): string {
+    return url.toLowerCase().endsWith('assets/aws.png')
+      ? 'assets/AWS_Certified_Cloud_Practitioner.pdf'
+      : url;
+  }
+
   ngAfterViewInit(): void {
     const observer = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
